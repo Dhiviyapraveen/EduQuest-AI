@@ -1,0 +1,12 @@
+{
+  "example_concepts": [
+    {
+      "concept": "Fourier Transform",
+      "notes": "Transform time signal to frequency domain. Basic calculus and complex numbers helpful."
+    },
+    {
+      "concept": "Binary Search",
+      "notes": "Requires understanding of sorted arrays and divide-and-conquer."
+    }
+  ]
+}
